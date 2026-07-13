@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "DataPrint Automate",
+    "slug": "dataprint-automate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#14161A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#14161A"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
